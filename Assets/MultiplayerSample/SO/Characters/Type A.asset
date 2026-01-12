@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d6ffea1cb09bba468c7c7d8e12b826f, type: 3}
+  m_Name: Type A
+  m_EditorClassIdentifier: 
+  id: 0
+  charName: Type A
+  classType: 1
+  icon: {fileID: 21300000, guid: 852bbbdce979fe740ae8cf2a2b28f64e, type: 3}
+  previewPrefab: {fileID: 5378794519702868543, guid: 22d7ef004d7014243bfa51d89ffded5a, type: 3}
+  runtimePrefab: {fileID: 5378794519702868543, guid: 22d7ef004d7014243bfa51d89ffded5a, type: 3}
+  description: descritption test character type A
